@@ -1,0 +1,35 @@
+/* SSH 密钥 / Git 工具页的补充样式，复用 tb-* 主样式，只补布局细节。 */
+.ssh-page, .git-page { gap: 14px; }
+.ssh-gap-top { margin-top: 10px; }
+.ssh-field-gap { margin-top: 10px; }
+.ssh-detail-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.ssh-fp { margin-top: 9px; font-size: 12px; }
+.ssh-detail-actions { margin-top: 12px; }
+.ssh-pass-row { display: flex; align-items: center; gap: 8px; }
+.ssh-pass-row input { flex: 1; min-width: 0; }
+.ssh-generated { margin-top: 12px; padding: 12px; border: 1px solid #2D5A3A; border-radius: 10px; background: #19321F; }
+.ssh-generated .tb-kv { margin-top: 8px; }
+.ssh-problem { border-color: #3F3F44; background: #262629; }
+.ssh-dot { width: 9px; height: 9px; border-radius: 50%; flex: none; background: #343438; box-shadow: 0 0 0 3px #262629; }
+.ssh-dot.critical { background: #C7433C; box-shadow: 0 0 0 3px #4A2426; }
+.ssh-dot.warning { background: #409CFF; box-shadow: 0 0 0 3px #3A3117; }
+.ssh-dot.ok { background: #30D158; box-shadow: 0 0 0 3px #19321F; }
+.ssh-probe-card { margin: 0; padding: 13px; border: 1px solid #343438; border-radius: 10px; background: #262629; }
+.ssh-probe-card.ssh-ok { border-color: #2D5A3A; background: #19321F; }
+.ssh-probe-card.ssh-fail { border-color: #6B2F30; background: #361B1D; }
+.ssh-probe-card details summary { cursor: pointer; margin: 8px 0 0; }
+.ssh-config-block { align-items: flex-start; }
+.ssh-task { display: flex; flex-direction: column; gap: 8px; }
+.ssh-task .tb-progress span { transition: width .25s ease; }
+.ssh-commit { align-items: flex-start; }
+.ssh-commit strong { flex: none; }
+.git-page .tb-seg { margin-bottom: 0; }
+.git-page .tb-field-row { align-items: start; }
+.git-repo-drop { position: relative; transition: border-color .18s ease, box-shadow .18s ease; }
+.git-drop-hint { margin-top: 6px; }
+.git-drop-active .git-repo-drop { border-color: #409CFF; box-shadow: 0 0 0 1px #409CFF55, 0 0 24px #409CFF22; }
+.git-drop-active .git-drop-hint { color: #FFD60A; }
+.ssh-page .tb-field-row { align-items: end; }
+.ssh-page input[readonly], .git-page input[readonly] { color: #D8D8DD; background: #1D1D20; }
+.ssh-page .tb-textarea, .git-page .tb-textarea { min-height: 90px; }
+.ssh-page #ssh-config-editor { min-height: 260px; }

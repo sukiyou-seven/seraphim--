@@ -1,0 +1,18 @@
+.file-drop-hint {
+  margin: 8px 0 12px;
+  padding: 10px 14px;
+  border: 1px dashed var(--border, #B8B8BE);
+  border-radius: 8px;
+  color: var(--muted, #58585E);
+  font-size: 13px;
+}
+#content.file-drop-active {
+  outline: 3px solid var(--accent, #409CFF);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+#content.file-drop-active .file-drop-hint {
+  background: rgba(64, 156, 255, .12);
+  color: inherit;
+}
+.field[hidden] { display: none; }

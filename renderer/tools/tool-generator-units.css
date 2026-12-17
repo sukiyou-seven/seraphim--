@@ -1,0 +1,45 @@
+/* 生成器 + 单位换算专用样式（暖色暗色），由 generator.js / units.js 自动注入。 */
+.tgu-hero .tb-card-head { margin-bottom: 10px; }
+.tgu-pane { display: flex; flex-direction: column; gap: 14px; }
+.tb-wrap { flex-wrap: wrap; }
+.tb-table-wrap { overflow-x: auto; }
+.tb-kv-row { display: flex; align-items: center; gap: 10px; padding: 7px 0; border-bottom: 1px solid #2C2C2F; min-width: 0; flex-wrap: wrap; }
+.tb-kv-row:last-child { border-bottom: 0; }
+.tb-kv-row .tb-label { flex: 0 0 90px; }
+.tb-kv-row .tb-mono { flex: 1; min-width: 0; }
+.tb-kv-row .tb-note { flex: 1 1 100%; }
+
+/* 生成器 */
+.tgu-wide-input { flex: 1; min-width: 240px; }
+.tgu-mini { padding: 4px 10px; font-size: 12px; }
+.tgu-bits-sum { padding: 7px 10px; background: #262629; border: 1px solid #2C2C2F; border-radius: 8px; color: #D8D8DD; }
+.tgu-output-box { background: #1D1D20; border: 1px solid #343438; border-radius: 10px; padding: 13px; }
+.tgu-big-text { font-size: 16px; line-height: 1.5; color: #F2F2F7; font-weight: 600; letter-spacing: .02em; }
+.tgu-binary { margin-top: 8px; color: #B8B8BE; letter-spacing: .08em; line-height: 1.6; word-break: break-all; }
+.tgu-binary-cell { letter-spacing: .04em; word-break: break-all; color: #7AB8FF; }
+.tgu-bullet { display: flex; gap: 8px; align-items: flex-start; padding: 5px 0; font-size: 13px; color: #D8D8DD; line-height: 1.6; }
+.tgu-bullet-num { flex: none; width: 20px; height: 20px; border-radius: 50%; background: #2C2C2F; color: #FFD60A; font-size: 11px; display: inline-flex; align-items: center; justify-content: center; margin-top: 1px; }
+.tgu-warn-box { background: #262629; border: 1px solid #16283E; border-radius: 9px; padding: 8px 12px; margin-top: 10px; }
+.tgu-warn-box .tgu-bullet { color: #FFD60A; }
+.tgu-warn-box .tgu-bullet-num { background: #16283E; color: #F2F2F7; }
+
+/* 尺码换算 */
+.tgu-chart-group { margin-bottom: 10px; }
+.tgu-chart-group:last-child { margin-bottom: 0; }
+.tgu-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.tgu-chip { border: 1px solid #343438; background: #262629; color: #D8D8DD; border-radius: 999px; padding: 5px 12px; font-size: 13px; }
+.tgu-chip:hover { border-color: #0A84FF; color: #F2F2F7; }
+.tgu-chip.active { background: #234B7D; border-color: #0A84FF; color: #F2F2F7; }
+.tgu-size-column { flex: 0 0 200px; }
+.tgu-size-input { flex: 1; min-width: 180px; max-width: 360px; }
+.tgu-size-scroll { max-height: 520px; overflow: auto; border: 1px solid #2C2C2F; border-radius: 9px; }
+.tgu-size-table { min-width: 560px; }
+.tgu-size-table thead th { position: sticky; top: 0; background: #262629; z-index: 1; white-space: nowrap; }
+.tgu-size-table td { white-space: nowrap; text-align: center; }
+.tgu-size-table td:first-child, .tgu-size-table th:first-child { text-align: left; }
+.tgu-measure-head { color: #409CFF !important; }
+.tgu-pivot-cell { color: #F2F2F7; font-weight: 600; }
+.tgu-matched-row td { background: #2C2C2F; border-top: 1px solid #0A84FF; border-bottom: 1px solid #0A84FF; }
+.tgu-match { background: #262629; border: 1px solid #343438; border-radius: 10px; padding: 11px 12px; margin-top: 10px; }
+.tgu-copy-row, .tgu-copy-size { flex: none; }
+.tgu-size-table td:last-child { text-align: right; }

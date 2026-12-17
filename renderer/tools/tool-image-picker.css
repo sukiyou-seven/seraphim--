@@ -1,0 +1,192 @@
+/* 图片工具与屏幕取色器的补充样式，沿用 toolbox.css 的暖色暗色变量。 */
+.tb-image-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  max-height: 560px;
+  padding: 10px;
+  background:
+    linear-gradient(45deg, #262629 25%, transparent 25%, transparent 75%, #262629 75%) 0 0 / 18px 18px,
+    linear-gradient(45deg, #262629 25%, transparent 25%, transparent 75%, #262629 75%) 9px 9px / 18px 18px,
+    #262629;
+  border: 1px solid #2C2C2F;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.tb-image-preview img,
+.tb-image-preview canvas {
+  max-width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+.img-crop-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  background: #1D1D20;
+  border: 1px solid #2C2C2F;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.img-crop-canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  cursor: crosshair;
+  touch-action: none;
+}
+.img-wm-canvas {
+  max-width: 100%;
+  max-height: 520px;
+  width: auto;
+  height: auto;
+}
+.tb-thumb-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
+  gap: 10px;
+}
+.tb-thumb-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 9px;
+  background: #262629;
+  border: 1px solid #2C2C2F;
+  border-radius: 9px;
+  min-width: 0;
+}
+.tb-thumb-card img {
+  width: 100%;
+  height: 110px;
+  object-fit: contain;
+  background: #1D1D20;
+  border-radius: 6px;
+}
+.tb-thumb-card .tb-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tb-file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tb-gap-top { margin-top: 10px; }
+
+/* ---------- 屏幕取色器 ---------- */
+.pk-page .tb-card { display: flex; flex-direction: column; gap: 12px; }
+.pk-current { display: flex; align-items: center; gap: 16px; }
+.pk-swatch {
+  position: relative;
+  width: 118px;
+  height: 118px;
+  flex: 0 0 auto;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #343438;
+  background-color: #2C2C2F;
+  background-image:
+    linear-gradient(45deg, #2C2C2F 25%, transparent 25%, transparent 75%, #2C2C2F 75%),
+    linear-gradient(45deg, #2C2C2F 25%, transparent 25%, transparent 75%, #2C2C2F 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 8px 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.pk-swatch::after,
+.pk-history-chip::after,
+.pk-palette-chip::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--pk-color, transparent);
+  pointer-events: none;
+}
+.pk-current-meta { min-width: 0; }
+.pk-hex { font: 600 22px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0.04em; color: #F2F2F7; }
+.pk-manual { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.pk-formats { display: flex; flex-direction: column; gap: 6px; }
+.pk-format {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  background: #262629;
+  border: 1px solid #2C2C2F;
+  border-radius: 8px;
+}
+.pk-format-label { color: #B8B8BE; font-size: 12px; }
+.pk-format-value { font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pk-current-actions { justify-content: flex-end; }
+.pk-history { display: flex; flex-wrap: wrap; gap: 8px; }
+.pk-history-chip {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border-radius: 9px;
+  overflow: hidden;
+  border: 1px solid #343438;
+  cursor: pointer;
+  background-color: #2C2C2F;
+  background-image:
+    linear-gradient(45deg, #2C2C2F 25%, transparent 25%, transparent 75%, #2C2C2F 75%),
+    linear-gradient(45deg, #2C2C2F 25%, transparent 25%, transparent 75%, #2C2C2F 75%);
+  background-size: 10px 10px;
+  background-position: 0 0, 5px 5px;
+}
+.pk-history-chip:hover { transform: translateY(-1px); border-color: #409CFF; }
+.pk-palette { display: flex; flex-direction: column; gap: 8px; }
+.pk-palette-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+  border: 1px solid #2C2C2F;
+  border-radius: 9px;
+  background: #262629;
+  cursor: pointer;
+  text-align: left;
+}
+.pk-palette-item:hover { border-color: #409CFF; background: #262629; }
+.pk-palette-chip {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border-radius: 9px;
+  overflow: hidden;
+  border: 1px solid #343438;
+  background-color: #2C2C2F;
+  background-image:
+    linear-gradient(45deg, #2C2C2F 25%, transparent 25%, transparent 75%, #2C2C2F 75%),
+    linear-gradient(45deg, #2C2C2F 25%, transparent 25%, transparent 75%, #2C2C2F 75%);
+  background-size: 10px 10px;
+  background-position: 0 0, 5px 5px;
+}
+.pk-palette-meta { display: flex; flex-direction: column; min-width: 0; }
+.pk-palette-label { color: #D8D8DD; font-size: 13px; }
+.pk-palette-hex { color: #98989D; font: 11px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace; }
+.pk-stage { position: relative; display: flex; justify-content: center; overflow: hidden; border: 1px solid #2C2C2F; border-radius: 10px; background: #1D1D20; }
+.pk-preview { max-width: 100%; max-height: 520px; display: block; cursor: crosshair; image-rendering: pixelated; }
+.pk-magnifier { position: absolute; padding: 3px; background: #1D1D20; border: 1px solid #409CFF; border-radius: 8px; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55); pointer-events: none; }
+.pk-hover { position: absolute; padding: 4px 8px; border-radius: 6px; background: #262629; border: 1px solid #343438; color: #D8D8DD; font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; pointer-events: none; }
+.pk-autocopy { color: #B8B8BE; }
+.pk-perm-card { border-color: #343438; }
+.pk-perm-tag { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px; font-size: 12px; border: 1px solid #343438; color: #B8B8BE; }
+.pk-perm-tag.ok { color: #5BE07A; border-color: #2D5A3A; background: rgba(48, 209, 88, 0.14); }
+.pk-perm-tag.warn { color: #FFD60A; border-color: #1B3350; background: rgba(64, 156, 255, 0.12); }
+.pk-perm-tag.bad { color: #FF9A94; border-color: #6B2F30; background: rgba(199, 67, 60, 0.14); }
+.pk-perm-actions { margin-top: 4px; }
+@media (max-width: 760px) {
+  .pk-current { flex-wrap: wrap; }
+  .pk-format { grid-template-columns: 76px minmax(0, 1fr) auto; }
+  .pk-manual { grid-template-columns: 1fr; }
+}

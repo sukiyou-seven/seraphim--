@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Seraphim 工具箱</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="brand.css">
+  <link rel="stylesheet" href="picker.css">
+  <link rel="stylesheet" href="files.css">
+  <link rel="stylesheet" href="vendor/xterm.css">
+  <link rel="stylesheet" href="toolbox.css">
+  <link rel="stylesheet" href="tools/tool-security.css">
+  <link rel="stylesheet" href="tools/tool-calendar.css">
+  <link rel="stylesheet" href="tools/tool-generator-units.css">
+  <link rel="stylesheet" href="tools/tool-net-balance.css">
+  <link rel="stylesheet" href="tools/tool-ssh-git.css">
+  <link rel="stylesheet" href="tools/tool-remote-autoclick.css">
+  <link rel="stylesheet" href="tools/tool-image-picker.css">
+  <link rel="stylesheet" href="tools/tool-v2ray.css">
+  <link rel="stylesheet" href="swiftui-theme.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><img class="brand-mark" src="../assets/icon.png" alt=""><div><strong>Seraphim</strong><small>服务器 · 工具箱</small></div></div>
+      <nav id="navigation"></nav>
+      <div class="sidebar-footer">Electron · <span id="platform"></span></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="server-switch"><span class="eyebrow">当前连接</span><select id="connection-select" aria-label="服务器连接"></select></div>
+        <div class="top-actions"><button id="connection-edit" class="secondary">连接设置</button><button id="connection-add" class="secondary">添加服务器</button><button id="refresh" class="secondary">刷新</button></div>
+      </header>
+      <main>
+        <div class="page-heading"><div><span class="eyebrow" id="section-group"></span><h1 id="section-title"></h1><p id="section-subtitle"></p></div><div id="page-actions"></div></div>
+        <div id="notice" role="status"></div>
+        <div id="content"></div>
+      </main>
+    </div>
+  </div>
+  <dialog id="modal"><form id="modal-form" method="dialog"><div id="modal-content"></div><div class="dialog-actions"><button type="button" id="modal-cancel" class="secondary">取消</button><button type="submit" id="modal-submit">保存</button></div></form></dialog>
+  <dialog id="path-modal"><div id="path-content"></div></dialog>
+  <script src="vendor/xterm.js"></script>
+  <script src="vendor/addon-fit.js"></script>
+  <script src="vendor/jsQR.js"></script>
+  <script src="vendor/zxing.min.js"></script>
+  <script src="vendor/lunar.js"></script>
+  <script src="app.js"></script>
+  <script src="toolbox.js"></script>
+  <script src="tools/shared.js"></script>
+  <script src="tools/clipboard.js"></script>
+  <script src="tools/net.js"></script>
+  <script src="tools/balance.js"></script>
+  <script src="tools/remote.js"></script>
+  <script src="tools/v2ray.js"></script>
+  <script src="tools/crypto.js"></script>
+  <script src="tools/sshkey.js"></script>
+  <script src="tools/encoders.js"></script>
+  <script src="tools/generator.js"></script>
+  <script src="tools/units.js"></script>
+  <script src="tools/devkit.js"></script>
+  <script src="tools/calendar.js"></script>
+  <script src="tools/git.js"></script>
+  <script src="tools/image.js"></script>
+  <script src="tools/picker.js"></script>
+  <script src="tools/screenshot.js"></script>
+  <script src="tools/autoclick.js"></script>
+</body>
+</html>
